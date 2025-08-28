@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <title>Formulário de Inscrição</title>
+    <link rel="stylesheet" href="9_fernando.css" />
+</head>
+<body>
+
+    <form>
+        <label>
+            Insira uma Imagem:
+            <input type="file" name="imagem" />
+        </label>
+        <br/>
+
+        <label>
+            Nome:
+            <input type="text" name="nome" maxlength="250" placeholder="Insira seu nome" />
+        </label>
+        <br/>
+
+        <label>
+            Sobrenome:
+            <input type="text" name="sobrenome" maxlength="250" placeholder="Insira seu sobrenome" />
+        </label>
+        <br/>
+
+        <label>
+            Data de nascimento:
+            <input type="date" name="data_nascimento" />
+        </label>
+        <br/>
+
+        <label>
+            Idade:
+            <input type="text" name="idade" size="4" />
+        </label>
+        <br/>
+
+        <label>
+            E-mail:
+            <input type="email" name="email" placeholder="Insira seu e-mail"/>
+        </label>
+        <br/>
+
+        <fieldset>
+            <legend>Formação Acadêmica:</legend>
+            <label><input type="radio" name="formacao" value="fundamental" /> Ensino Fundamental</label><br/>
+            <label><input type="radio" name="formacao" value="medio" /> Ensino Médio</label><br/>
+            <label><input type="radio" name="formacao" value="superior" /> Ensino Superior</label><br/>
+            <label><input type="radio" name="formacao" value="pos_esp" /> Pós Graduação - Especialização</label><br/>
+            <label><input type="radio" name="formacao" value="pos_mestrado" /> Pós Graduação - Mestrado</label><br/>
+            <label><input type="radio" name="formacao" value="pos_doutorado" /> Pós Graduação - Doutorado</label>
+        </fieldset>
+        <br/>
+
+        <label>
+            Nome do Curso:
+            <select name="curso" disabled>
+                <option>Desenvolvimento e Análise de Sistemas</option>
+            </select>
+        </label>
+        <br/>
+
+        <fieldset>
+            <legend>Situação:</legend>
+            <label><input type="radio" name="situacao" value="andamento" disabled /> Em Andamento</label><br/>
+            <label><input type="radio" name="situacao" value="completo" disabled /> Completo</label><br/>
+            <label><input type="radio" name="situacao" value="incompleto" disabled /> Incompleto</label><br/>
+        </fieldset>
+        <br/>
+
+        <label>
+            Qual sua satisfação em relação ao curso?
+            <input type="range" name="satisfacao" min="0" max="10" />
+        </label>
+        <br/>
+
+        <label>
+            Descreva como está sendo sua experiência até o momento:<br/>
+            <textarea name="descricao" placeholder="Descreva aqui..."></textarea>
+        </label>
+        <br/>
+
+        <label>
+            Escolha uma senha:
+            <input type="password" name="senha" placeholder="Digite sua Senha" />
+        </label>
+        <br/>
+
+        <label>
+            Confirme sua senha:
+            <input type="password" name="confirma_senha" placeholder="Digite sua Senha" />
+        </label>
+        <br/>
+
+        <fieldset>
+            <legend>Confirme:</legend>
+            <label><input type="checkbox" name="concorda_termos" /> Você concorda com os termos?</label><br/>
+            <label><input type="checkbox" name="receber_emails" /> Você gostaria de receber e-mails com notificações?</label>
+        </fieldset>
+        <br/>
+
+        <button>Salvar</button>
+    </form>
+</body>
+</html>

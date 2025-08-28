@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Landing Page — Modelo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="1_fernando.css" />
+</head>
+<body>
+ 
+  <header class="container header">
+    <a class="logo" href="#">Fernando Francisco Constantino</a>
+    <nav class="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contato" class="btn btn--sm">Contato</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__content">
+        <h1>Seu título forte e claro</h1>
+        <p>Um subtítulo curto explicando o valor do seu produto/serviço.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#contato">Começar agora</a>
+          <a class="btn btn--ghost" href="#sobre">Saiba mais</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        
+        <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=1200&auto=format&fit=crop" alt="Imagem destaque">
+      </div>
+    </div>
+    <div class="hero__blur"></div>
+  </section>
+
+  <section id="sobre" class="container section">
+    <div class="section__head">
+      <h2>Por que escolher a gente?</h2>
+      <p>Texto breve explicando sua proposta e diferenciais.</p>
+    </div>
+
+    <div class="grid grid--3">
+      <article class="card">
+        <h3>Rápido</h3>
+        <p>Processos simples e resultados ágeis para você não perder tempo.</p>
+      </article>
+      <article class="card">
+        <h3>Seguro</h3>
+        <p>Boas práticas, privacidade e confiabilidade em primeiro lugar.</p>
+      </article>
+      <article class="card">
+        <h3>Escalável</h3>
+        <p>Cresça sem dor de cabeça, com base sólida e estável.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="servicos" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Serviços</h2>
+        <p>Liste aqui o que você oferece.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="card card--line">
+          <h3>Consultoria</h3>
+          <ul class="list">
+            <li>Diagnóstico inicial</li>
+            <li>Plano de ação</li>
+            <li>Acompanhamento</li>
+          </ul>
+          <a href="#contato" class="btn btn--sm stretch">Solicitar</a>
+        </article>
+        <article class="card card--line">
+          <h3>Desenvolvimento</h3>
+          <ul class="list">
+            <li>Sites e apps</li>
+            <li>Integrações</li>
+            <li>Automação</li>
+          </ul>
+          <a href="#contato" class="btn btn--sm stretch">Contratar</a>
+        </article>
+        <article class="card card--line">
+          <h3>Suporte</h3>
+          <ul class="list">
+            <li>Monitoramento</li>
+            <li>Manutenção</li>
+            <li>Melhorias</li>
+          </ul>
+          <a href="#contato" class="btn btn--sm stretch">Assinar</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria -->
+  <section id="galeria" class="container section">
+    <div class="section__head">
+      <h2>Galeria</h2>
+      <p>Exemplos recentes de trabalhos/projetos.</p>
+    </div>
+
+    <div class="grid grid--4">
+      <img class="thumb" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop" alt="">
+      <img class="thumb" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=800&auto=format&fit=crop" alt="">
+      <img class="thumb" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=800&auto=format&fit=crop" alt="">
+      <img class="thumb" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop" alt="">
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Fale com a gente</h2>
+        <p>Preencha e retornaremos em breve.</p>
+      </div>
+
+      <form class="form" action="#" method="post">
+        <div class="form__row">
+          <label>Nome
+            <input type="text" name="nome" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" required>
+          </label>
+        </div>
+        <label>Mensagem
+          <textarea name="mensagem" rows="5" required></textarea>
+        </label>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <p>© <span id="year"></span> SuaMarca. Todos os direitos reservados.</p>
+      <nav class="footer__nav">
+        <a href="#">Termos</a>
+        <a href="#">Privacidade</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => nav.classList.toggle('nav--open'));
+  </script>
+</body>
+</html>

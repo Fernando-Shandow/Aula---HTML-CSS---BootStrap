@@ -1,0 +1,119 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f6f8;
+    margin: 20px;
+    color: #333;
+  }
+  
+  form {
+    background: white;
+    max-width: 700px;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    margin: 0 auto;
+  }
+  
+  label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: 600;
+  }
+  
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="date"],
+  input[type="number"],
+  select,
+  textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px 10px;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+  }
+  
+  input[type="text"]:focus,
+  input[type="email"]:focus,
+  input[type="password"]:focus,
+  input[type="date"]:focus,
+  input[type="number"]:focus,
+  select:focus,
+  textarea:focus {
+    outline: none;
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+  }
+  
+  input[type="file"] {
+    margin-top: 8px;
+  }
+  
+  input[type="radio"],
+  input[type="checkbox"] {
+    margin-right: 6px;
+    cursor: pointer;
+  }
+  
+  input[type="range"] {
+    width: 300px;
+    margin-top: 8px;
+  }
+  
+  textarea {
+    min-height: 80px;
+    resize: vertical;
+    font-family: inherit;
+  }
+  
+  fieldset {
+    border: none;
+    margin: 15px 0;
+    padding: 0;
+  }
+  
+  button {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: 600;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #45a049;
+  }
+  
+  /* Estilo para o texto das observações (vermelho) */
+  .small-note {
+    color: #d9534f;
+    font-size: 13px;
+    margin-left: 10px;
+    font-weight: 500;
+    display: inline-block;
+  }
+  
+  /* Organização dos radios */
+  .radio-group label {
+    font-weight: normal;
+    margin-right: 20px;
+  }
+  
+  /* Linha de grupos alinhados lado a lado */
+  .inline-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 6px;
+  }
+  
